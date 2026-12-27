@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/SiriUICore.framework/SiriUICore
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _SUICGetSiriUILanguageCode, _SUICPluginSiriDisambiguationDomainsKey, _SUICPluginSiriDomainsKey,
                           _SUICPluginSiriProviderDomainsKey, _SUICPurgeCachedLocalizedStrings, _SUICSetSiriUILanguageCode,
                           _SUICSiriLanguageIsRTL, _SiriUICoreVersionNumber, _SiriUICoreVersionString ]

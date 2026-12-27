@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/system/libsystem_network.dylib
@@ -8,7 +8,7 @@ compatibility-version: 1
 objc-constraint:       retain_release
 parent-umbrella:       System
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _NETCORE_XPC_TYPE_ANY, ___nw_create_backtrace_string,
                             ___nw_should_simulate_crash, ___nwlog_debug_c,
                             ___nwlog_default_c, ___nwlog_enable_stderr,

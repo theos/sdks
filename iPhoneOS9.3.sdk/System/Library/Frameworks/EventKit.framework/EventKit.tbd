@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/EventKit.framework/EventKit
 current-version:       100
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CalAttendeeStatusToEKParticipantStatus, _CurrentLocaleExpectsMultipleFamilyNames,
                           _CurrentLocaleExpectsSurnameFirst, _DisplayNameStringForIdentityWithProperties,
                           _EKAlarmLocationBundlePath, _EKAvailabilitySpanTypeAsString, _EKCADErrorDomain,

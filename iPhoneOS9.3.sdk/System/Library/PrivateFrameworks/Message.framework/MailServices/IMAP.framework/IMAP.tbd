@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/Message.framework/MailServices/IMAP.framework/IMAP
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _IMAPAccountOfflineOperationQueuedNotification, _IMAPESearchAllKey, _IMAPESearchCountKey,
                           _IMAPESearchMaxKey, _IMAPESearchMinKey, _IMAPESearchTagKey, _IMAPServerPathPrefix,
                           _MFAPSManagerDeviceTokenChangedNote, _MFAuthSchemeGmailClientToken, _MFAuthSchemeNewcastle,

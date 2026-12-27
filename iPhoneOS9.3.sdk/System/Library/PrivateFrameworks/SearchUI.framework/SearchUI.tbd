@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/SearchUI.framework/SearchUI
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _SearchUIAlignmentCenter, _SearchUIAlignmentLeft, _SearchUIAlignmentRight,
                           _SearchUICardSectionTypeDescription, _SearchUICardSectionTypeKeyValueData,
                           _SearchUICardSectionTypeMovie, _SearchUICardSectionTypeNowPlaying, _SearchUICardSectionTypeRichTitle,

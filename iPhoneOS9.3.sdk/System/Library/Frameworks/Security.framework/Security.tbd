@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/Security.framework/Security
 current-version:       0
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CFArrayOfSOSPeerInfosSortByID, _CFPropertyListCreateDERData, _CFPropertyListCreateWithDERData,
                           _CFSetCreateMutableForSOSPeerInfosByID, _CSSMOID_ECDSA_WithSHA1, _CSSMOID_ECDSA_WithSHA256,
                           _CSSMOID_ECDSA_WithSHA384, _CSSMOID_MD5WithRSA, _CSSMOID_PKCS5_HMAC_SHA1, _CSSMOID_SHA1,

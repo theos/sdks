@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/system/libsystem_network.dylib
 current-version:       583.50.1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ ___nw_create_backtrace_string, ___nwlog_debug_c, ___nwlog_debug_magic_c, ___nwlog_err_c,
                           ___nwlog_err_magic_c, ___nwlog_info_c, ___nwlog_info_magic_c, ___system_networkVersionNumber,
                           ___system_networkVersionString, _ccptap_fetch_fd, _copyassocids, _copyconnids, _copyconninfo,

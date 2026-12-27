@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
 current-version:       1290.11
 compatibility-version: 150
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CFAbsoluteTimeAddGregorianUnits, _CFAbsoluteTimeGetCurrent, _CFAbsoluteTimeGetDayOfWeek,
                           _CFAbsoluteTimeGetDayOfYear, _CFAbsoluteTimeGetDifferenceAsGregorianUnits,
                           _CFAbsoluteTimeGetGregorianDate, _CFAbsoluteTimeGetWeekOfYear, _CFAllocatorAllocate,

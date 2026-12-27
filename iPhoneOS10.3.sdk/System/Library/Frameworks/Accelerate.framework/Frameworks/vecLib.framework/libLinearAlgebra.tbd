@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libLinearAlgebra.dylib
@@ -8,7 +8,7 @@ compatibility-version: 1
 objc-constraint:       retain_release
 parent-umbrella:       vecLib
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _la_add_attributes, _la_diagonal_matrix_from_vector,
                             _la_difference, _la_elementwise_product,
                             _la_identity_matrix, _la_inner_product,

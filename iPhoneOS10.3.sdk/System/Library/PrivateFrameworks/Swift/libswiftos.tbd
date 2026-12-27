@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftos.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TF2os6os_logFtVs12StaticString3dsoGSqSV_3logCSo5OSLog4typeVSC9OSLogTypeGSaPs7CVarArg___T_,
                             __TF2osg16OS_LOG_TYPE_INFOVSC9OSLogType,
                             __TF2osg17OS_LOG_TYPE_DEBUGVSC9OSLogType,

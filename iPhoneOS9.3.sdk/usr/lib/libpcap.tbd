@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libpcap.A.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ ___pcap_atodn, ___pcap_atoin, ___pcap_nametodnaddr, _add_addr_to_iflist, _add_or_find_if, _blocks,
                           _bpf_dump, _bpf_error, _bpf_filter, _bpf_image, _bpf_optimize, _bpf_validate, _capture_source_types,
                           _dlt_to_linktype, _dup_sockaddr, _edges, _eproto_db, _finish_parse, _gen_acode, _gen_and, _gen_arth,

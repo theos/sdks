@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/IMFoundation.framework/IMFoundation
 current-version:       800
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _ExtractURLQueries, _FZAVErrorDomain, _FZCreateIMMessageItemsFromSerializedArray,
                           _FZCreateSerializedIMMessageItemsfromArray, _FZRelayParameter_ConnectionID, _FZRelayParameter_PeerBlob,
                           _FZRelayParameter_PeerID, _FZRelayParameter_PeerNatIP, _FZRelayParameter_PeerNatType,

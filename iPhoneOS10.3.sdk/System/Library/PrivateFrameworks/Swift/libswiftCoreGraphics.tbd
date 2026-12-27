@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftCoreGraphics.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TF12CoreGraphics12CGPathAddArcFTGSqCSo13CGMutablePath_GSPVSC17CGAffineTransform_VS_7CGFloatS2_S2_S2_S2_Sb_T_,
                             __TF12CoreGraphics12CGRectDivideFTVSC6CGRectGSpS0__GSpS0__VS_7CGFloatOSC10CGRectEdge_T_,
                             __TF12CoreGraphics13CGContextClipFGSqCSo9CGContext_T_,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CloudPhotoLibrary.framework/CloudPhotoLibrary
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CPLErrorDomain, _CPLErrorRecordIdentifiersWithMissingResourcesKey,
                           _CPLErrorRejectedRecordIdentifiersKey, _CPLErrorResetReason, _CPLErrorRetryAfterDateKey,
                           _CPLSyncProgressCountOfPulledAssetsKey, _CPLSyncProgressStateKey, __CPLAbort,

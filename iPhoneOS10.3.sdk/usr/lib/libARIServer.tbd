@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libARIServer.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _ARIMSGDEF_GROUP01_bsp, _ARIMSGDEF_GROUPS,
                             _ARIMSGDEF_GROUPS_SZ, _ARI_AriACK_Extract,
                             _ARI_AriBBLogInd_Extract, _ARI_AriGrpAttribReq_BLK,

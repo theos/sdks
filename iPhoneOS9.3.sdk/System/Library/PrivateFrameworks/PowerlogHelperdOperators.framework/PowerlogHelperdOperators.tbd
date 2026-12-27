@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/PowerlogHelperdOperators.framework/PowerlogHelperdOperators
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _PeakForce, _PeakForceMajorRadius, _PeakForceMillimetersFromEdge, _PeakForceMinorRadius,
                           _PeakForceProximity, _PowerlogHelperdOperatorsVersionNumber, _PowerlogHelperdOperatorsVersionString,
                           _UpSeconds, _asllog, _batteryThread, _bq_sealed, _bq_sleep_mode, _bq_vlow_enable, _bq_write_dfchecksum,

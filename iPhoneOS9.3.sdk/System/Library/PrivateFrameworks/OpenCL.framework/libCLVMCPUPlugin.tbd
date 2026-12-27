@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/OpenCL.framework/libCLVMCPUPlugin.dylib
 current-version:       157.2
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _Link, __ZN11SectionData8addFixupEj10RefCluster7RefKindPKci,
                           __ZN11SectionData8addFixupEj10RefCluster7RefKindPS_yi,
                           __ZN11SectionData8addFixupEj10RefCluster7RefKindy, __ZN11SectionDataC1EPKcPK10section_64j,

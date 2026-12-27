@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/system/libsystem_kernel.dylib
 current-version:       3248.61.1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _NDR_record, _____old_semwait_signal_nocancel, _____sigwait_nocancel, ____kernelVersionNumber,
                           ____kernelVersionString, ___accept, ___accept_nocancel, ___access_extended, ___aio_suspend_nocancel,
                           ___bind, ___bsdthread_create, ___bsdthread_ctl, ___bsdthread_register, ___bsdthread_terminate,

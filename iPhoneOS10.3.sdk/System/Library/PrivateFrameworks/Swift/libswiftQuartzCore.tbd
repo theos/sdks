@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftQuartzCore.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TFE10QuartzCoreVSC13CATransform3D19_bridgeToObjectiveCfT_CSo7NSValue,
                             __TTSf4g_d___TZFE10QuartzCoreVSC13CATransform3D36_unconditionallyBridgeFromObjectiveCfGSqCSo7NSValue_S0_,
                             __TTSf4g_n_d___TZFE10QuartzCoreVSC13CATransform3D34_conditionallyBridgeFromObjectiveCfTCSo7NSValue6resultRGSqS0___Sb,

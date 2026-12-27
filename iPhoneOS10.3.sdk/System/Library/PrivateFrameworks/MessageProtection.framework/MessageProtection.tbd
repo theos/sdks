@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/MessageProtection.framework/MessageProtection
 current-version:       81.50.2
 compatibility-version: 1
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _SecExposeStream, _SecMPCopyProtectedMsgHash,
                             _SecMPFIAppendSerialization, _SecMPFICopyProtClass,
                             _SecMPFIPurgeAllFromKeychain,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libmecabra.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _BurstTrieCompile, _EmojiDictionaryCompile, _IndexedSearchDictionaryBuild, _MecabraAcceptCandidate,
                           _MecabraAdaptToContext, _MecabraAdaptToTokenizedText, _MecabraAdaptToTokenizedTextWithEffectiveTime,
                           _MecabraAdaptToUntokenizedText, _MecabraAddSpecialtyDictionary, _MecabraAnalysisContextAddCandidate,

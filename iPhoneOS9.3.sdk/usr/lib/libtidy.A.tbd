@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libtidy.A.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _tidyAccessWarningCount, _tidyAttrFirst, _tidyAttrGetABBR, _tidyAttrGetALINK, _tidyAttrGetALT,
                           _tidyAttrGetBGCOLOR, _tidyAttrGetById, _tidyAttrGetCHECKED, _tidyAttrGetCOLSPAN, _tidyAttrGetCONTENT,
                           _tidyAttrGetDATAFLD, _tidyAttrGetFOR, _tidyAttrGetHEIGHT, _tidyAttrGetHREF, _tidyAttrGetHTTP_EQUIV,

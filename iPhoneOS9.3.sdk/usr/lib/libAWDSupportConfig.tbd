@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libAWDSupportConfig.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZN18VectorOutputStream4NextEPPvPi, __ZN18VectorOutputStream6BackUpEi,
                           __ZN18VectorOutputStreamC1EPNSt3__16vectorIhNS0_9allocatorIhEEEE,
                           __ZN18VectorOutputStreamC2EPNSt3__16vectorIhNS0_9allocatorIhEEEE, __ZN18VectorOutputStreamD0Ev,

@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libLLVM.dylib
 current-version:       3702.3.92
 compatibility-version: 1
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _ConvertUTF16toUTF32, _ConvertUTF16toUTF8,
                             _ConvertUTF32toUTF16, _ConvertUTF32toUTF8,
                             _ConvertUTF8toUTF16, _ConvertUTF8toUTF32,

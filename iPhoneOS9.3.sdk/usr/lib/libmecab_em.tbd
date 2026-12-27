@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libmecab_em.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZN5MeCab12createTaggerEPKc, __ZN5MeCab12createTaggerEiPPc, __ZN5MeCab14getTaggerErrorEv,
                           _mecab_cost_train, _mecab_destroy, _mecab_dict_gen, _mecab_dict_index, _mecab_dictionary_info,
                           _mecab_do, _mecab_format_node, _mecab_get_input_code, _mecab_get_lastname_length,

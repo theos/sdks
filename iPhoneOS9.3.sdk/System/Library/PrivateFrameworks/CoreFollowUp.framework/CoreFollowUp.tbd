@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CoreFollowUp.framework/CoreFollowUp
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CoreFollowUpVersionNumber, _CoreFollowUpVersionString, _FLDaemonExportedInterface, _FLLoc, _FLLog ]
     objc-classes:       [ _FLConstants, _FLDaemon, _FLFollowUpAction, _FLFollowUpController, _FLFollowUpItem,
                           _FLFollowUpNotification, _FLHSA2LoginNotification, _FLHSA2PasswordResetNotification, _FLLogController ]

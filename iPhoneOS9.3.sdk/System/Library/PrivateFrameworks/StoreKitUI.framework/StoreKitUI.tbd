@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/StoreKitUI.framework/StoreKitUI
 current-version:       798.46
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _SKUIABPropertyID, _SKUIAVFoundationFramework, _SKUIAccountsFramework, _SKUIAccountsUIFramework,
                           _SKUIActivityIndicatorReuseIdentifier, _SKUIActivityTypeAddToWishlist, _SKUIActivityTypeGift,
                           _SKUIAddressBookFramework, _SKUIAddressBookUIFramework, _SKUIAllowsLandscapePhone,

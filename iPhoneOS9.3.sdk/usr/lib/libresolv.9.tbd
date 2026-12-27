@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libresolv.9.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ ___libresolv_9VersionNumber, ___libresolv_9VersionString, ___res_9_p_type_syms, ___res_nsearch_list_2,
                           ___res_opcodes, ___res_p_cert_syms, ___res_p_class_syms, ___res_p_key_syms, ___res_p_rcode_syms,
                           __dns_parse_question_internal, __dns_parse_resource_record_internal, __res_9_h_errno_set,

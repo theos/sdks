@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libedit.3.dylib
 current-version:       3
 compatibility-version: 2
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ ___ct_decode_string, ___ct_encode_string,
                             ___edit_3VersionNumber, ___edit_3VersionString,
                             __el_fn_complete, __el_fn_sh_complete,

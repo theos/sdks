@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/system/libsystem_notify.dylib
 current-version:       150.40.1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ ___libsystem_notifyVersionNumber, ___libsystem_notifyVersionString, __nc_list_append, __nc_list_chop,
                           __nc_list_concat, __nc_list_count, __nc_list_data, __nc_list_delete, __nc_list_extract, __nc_list_find,
                           __nc_list_free, __nc_list_free_list, __nc_list_head, __nc_list_new, __nc_list_next, __nc_list_prepend,

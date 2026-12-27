@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libAWDProtobufBluetooth.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZN3awd7metrics16BluetoothPairing10SharedCtorEv, __ZN3awd7metrics16BluetoothPairing10SharedDtorEv,
                           __ZN3awd7metrics16BluetoothPairing16default_instanceEv,
                           __ZN3awd7metrics16BluetoothPairing17default_instance_E,

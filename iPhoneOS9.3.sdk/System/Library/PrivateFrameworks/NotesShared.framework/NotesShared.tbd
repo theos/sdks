@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/NotesShared.framework/NotesShared
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _HSBfromRGB, _ICAccessibilityLocalizedNumber, _ICAccessibilityLocalizedPercent,
                           _ICAccessibilityLocalizedUnsignedInteger, _ICAccessibilityNeedsAccessibilityElements,
                           _ICAccessibilityPerformBlockOnMainThreadAfterDelay, _ICAccessibilityPostAnnouncementNotification,

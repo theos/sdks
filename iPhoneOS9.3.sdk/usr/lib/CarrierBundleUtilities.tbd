@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/CarrierBundleUtilities.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __Z12VerifyDigestN3ctu2cf11CFSharedRefIK8__CFDataEES4_P8__SecKey12DigestPrefix,
                           __Z15createSecKeyRefPKhi,
                           __Z15doSecVerify_iOSN3ctu2cf11CFSharedRefIK8__CFDataEES4_P8__SecKey12DigestPrefix,

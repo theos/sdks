@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libThaiTokenizer.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CreateTransitionArrayFromTrie, _GetChunk, _GetTokenizedSegmentedPoints, _GetTokenizedStrings,
                           _ReleaseTransitionTable, _Search, _SetChunk, _StackCreate, _StackGetValue, _StackIsEmpty, _StackIsFull,
                           _StackPop, _StackPush, _StackRelease, _ThaiTokenizerAdvanceToNextToken, _ThaiTokenizerCreate,

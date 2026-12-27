@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libgll.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AcqMgr_SortSvIds, _AidSourceName, _AlmMgr_SortSvIds, _AppleGllAssertCallback,
                           _AppleRequestorRegistration, _Array1Glob, _Array2Glob, _BoolGlob, _Char1Glob, _Char2Glob,
                           _ConstellationName, _Dhry11_Proc0, _ENTRY_PREFIX, _FarStartToDefault, _FeatureSetToDefault, _Func1,

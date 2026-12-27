@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/WirelessDiagnostics.framework/WirelessDiagnostics
 current-version:       757
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     re-exports:         [ /usr/lib/libAWDSupportFramework.dylib, /usr/lib/libAWDSupportInfo.dylib ]
     symbols:            [ _AWDPostSimpleMetric, _AWDPostSimpleMetricWithBool, _AWDPostSimpleMetricWithInteger,
                           _AWDPostSimpleMetricWithString, _AWDPostSimpleMetricWithUnsignedInteger,

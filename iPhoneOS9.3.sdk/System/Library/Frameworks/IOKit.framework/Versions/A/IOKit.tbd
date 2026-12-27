@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
 current-version:       275
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _IOAVAudioFormatTypeString, _IOAVAudioGetChannelAllocation, _IOAVAudioGetChannelAllocationDefault,
                           _IOAVAudioGetChannelLayoutData, _IOAVAudioGetSpeakerAllocationMask,
                           _IOAVAudioInterfaceCopyChannelLayoutElements, _IOAVAudioInterfaceCopyDiagnosticsString,

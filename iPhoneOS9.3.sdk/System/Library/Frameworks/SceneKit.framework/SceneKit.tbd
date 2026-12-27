@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/SceneKit.framework/SceneKit
 current-version:       186
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _C3DAllocatorCreate, _C3DAllocatorDelete, _C3DAllocatorFree, _C3DAllocatorNew,
                           _C3DAnimationManagerContainsSceneTimeBasedAnimation, _C3DAnimationManagerIsEmpty,
                           _C3DCopyInstanceVariables, _C3DCreateDataWithContentOfURL, _C3DCreateImageSourceWithURL,

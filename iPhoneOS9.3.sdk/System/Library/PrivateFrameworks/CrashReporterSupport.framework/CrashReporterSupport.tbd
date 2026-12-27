@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CrashReporterSupport.framework/CrashReporterSupport
 current-version:       14003.20
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AppAnalyticsEnabled, _AppleSupportContainerLocation, _BundleName, _CRAddBinaryImageHints,
                           _CRDisableCrashReporting, _CRDumpAllOldStructuredDataLogs, _CREnableCrashReporting, _CRIsAppleInternal,
                           _CRLogStructuredData, _CRParseStackShotDictionary, _CRSubmitProblemReport, _ConfigureCarrierDebugging,

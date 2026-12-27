@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/HomeKit.framework/HomeKit
 current-version:       244.34
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _HMAccessoryCategoryTypeBridge, _HMAccessoryCategoryTypeDoor, _HMAccessoryCategoryTypeDoorLock,
                           _HMAccessoryCategoryTypeFan, _HMAccessoryCategoryTypeGarageDoorOpener,
                           _HMAccessoryCategoryTypeLightbulb, _HMAccessoryCategoryTypeOther, _HMAccessoryCategoryTypeOutlet,

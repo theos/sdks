@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/MobileTimer.framework/MobileTimer
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AlarmAllowsSnoozeKey, _AlarmDayFromDayOfWeek, _AlarmDaySettingKey, _AlarmDetailContainerIdentifier,
                           _AlarmDetailLabelIdentifier, _AlarmEditingProxyIDPrefix, _AlarmEnabledSwitchIdentifier,
                           _AlarmFiredNotificationNamePrefix, _AlarmHourKey, _AlarmIdKey, _AlarmKeyCount, _AlarmLastModifiedKey,

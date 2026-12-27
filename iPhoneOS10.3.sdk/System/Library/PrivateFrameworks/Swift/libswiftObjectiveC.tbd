@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftObjectiveC.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TF10ObjectiveC15autoreleasepoolurFzT8invokingFzT_x_x,
                             __TF10ObjectiveC22_convertBoolToObjCBoolFSbVS_8ObjCBool,
                             __TF10ObjectiveC22_convertObjCBoolToBoolFVS_8ObjCBoolSb,

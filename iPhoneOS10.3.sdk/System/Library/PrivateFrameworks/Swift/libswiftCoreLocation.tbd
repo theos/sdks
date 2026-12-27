@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftCoreLocation.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TFE12CoreLocationVSC22CLLocationCoordinate2D19_bridgeToObjectiveCfT_CSo7NSValue,
                             __TFE12CoreLocationVSC7CLErrorg15alternateRegionGSqCSo8CLRegion_,
                             __TTSf4g_d___TZFE12CoreLocationVSC22CLLocationCoordinate2D36_unconditionallyBridgeFromObjectiveCfGSqCSo7NSValue_S0_,

@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/ProofReader.framework/ProofReader
@@ -7,7 +7,7 @@ current-version:       375
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _AltAndWrite, _AltOneToMultiChrCnv, _Alt_Str,
                             _AsciiStrCmp, _BinarySearch, _BuildEntry, _BuildForm,
                             _CMP_TLPOS, _CalExtBytesAfterCnv, _CalculateSize,

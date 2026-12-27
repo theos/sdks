@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CoreSuggestionsInternals.framework/CoreSuggestionsInternals
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CreateCFBurstTrieFromFilePath, _SGBytesToHex, _SGCaseInsensitiveEqual, _SGCaseInsensitiveStringHash,
                           _SGCleavePhoneNumberAndExtension, _SGCollapseWhitespaceAndStrip, _SGContactDetailTypeDescription,
                           _SGContactDetailTypeToEntityTypes, _SGConvertUtf8ByteOffsetsToUtf16WordOffsets,

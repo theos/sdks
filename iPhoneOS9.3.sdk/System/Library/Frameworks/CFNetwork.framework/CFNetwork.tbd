@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/CFNetwork.framework/CFNetwork
 current-version:       758.5.3
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CFCachedURLResponseCopyReceiverData, _CFCachedURLResponseCopyReceiverDataArray,
                           _CFCachedURLResponseCopyWrappedRequest, _CFCachedURLResponseCreateWithData,
                           _CFCachedURLResponseCreateWithDataArray, _CFCachedURLResponseCreateWithUserInfo,

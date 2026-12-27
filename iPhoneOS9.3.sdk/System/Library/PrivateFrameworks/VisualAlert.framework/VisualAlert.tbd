@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/VisualAlert.framework/VisualAlert
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     objc-classes:       [ _AXAutoForwardingLocalNotificationHandler, _AXCameraTorchManagerBackgroundAdapter,
                           _AXDistributedNotificationHandler, _AXLocalNotificationHandler, _AXNotificationHandler,
                           _AXTelephonyNotificationHandler, _AXVisualAlertManager, _AXVisualAlertSBBulletinSoundController,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/XPCService.framework/XPCService
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AppSandboxUtilRealPathForPath, _AppSandboxUtilRealPathForUTF8StringPath, _XPCServiceBundleExtention,
                           _XPCServiceBundleInfoDictionaryKey, _XPCServiceDictionaryAdditionalServicesKey,
                           _XPCServiceDictionaryAllowedClientsKey, _XPCServiceDictionaryDirtyJetsamMemoryLimit,

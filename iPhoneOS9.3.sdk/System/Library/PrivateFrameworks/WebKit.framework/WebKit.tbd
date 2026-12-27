@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/WebKit.framework/WebKit
 current-version:       601.1.46
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     re-exports:         [ /System/Library/PrivateFrameworks/WebKitLegacy.framework/WebKitLegacy ]
     symbols:            [ _DatabaseProcessMain, _DatabaseServiceInitializer, _NetworkProcessMain, _NetworkServiceInitializer,
                           _PluginServiceInitializer, _WKAccessibilityEnableEnhancedAccessibility,

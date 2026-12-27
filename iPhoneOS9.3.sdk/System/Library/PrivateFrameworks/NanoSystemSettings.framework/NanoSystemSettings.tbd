@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/NanoSystemSettings.framework/NanoSystemSettings
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _kNSSAboutAppsKey, _kNSSAboutAvailableStorageKey, _kNSSAboutBatteryCurrentCapacityKey,
                           _kNSSAboutBatteryIsChargingKey, _kNSSAboutPhotosKey, _kNSSAboutSongsKey, _kNSSAccountAltDSIDKey,
                           _kNSSAccountDSIDKey, _kNSSAccountIdentifierKey, _kNSSAccountIsAuthenticatedKey,

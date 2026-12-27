@@ -1,11 +1,11 @@
 ---
-archs:           [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:           [ armv7, armv7s, arm64 ]
 platform:        ios
 install-name:    /System/Library/PrivateFrameworks/TextInput.framework/KBLayouts_iPhone.dylib
 current-version: 1.0.0
 compatibility-version: 1.0.0
 exports:
-  - archs:            [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:            [ armv7, armv7s, arm64 ]
     symbols:          [ _UIKBBuildTreeNamed_1000101318_480x162_iPhone_Chinese10Key_Landscape_Cntrl_Row1_Row2_Geometry_List,
                         _UIKBBuildTreeNamed_100026520_GeometrySet, _UIKBBuildTreeNamed_1000599018_LandscapeTruffle_iPhone_Expansion_Alphabetic_Keyboard_Small_Letters,
                         _UIKBBuildTreeNamed_1000923637_PortraitTruffle_iPhone_Alphabetic_Keyboard_Small_Letters_Small_Display, _UIKBBuildTreeNamed_100102893_Portrait_iPhone_Alphabetic_Keyboard_Small_Letters,

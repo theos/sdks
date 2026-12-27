@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/AVFoundation.framework/AVFoundation
 current-version:       2
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     re-exports:         [ /System/Library/Frameworks/AVFoundation.framework/libAVFAudio.dylib ]
     symbols:            [ _AVAssetAssociatedSubtitlesTrackReferencesKey, _AVAssetChapterListTrackReferencesKey,
                           _AVAssetChapterMetadataGroupsDidChangeNotification, _AVAssetDownloadSessionAirPlayAuthorizationInfoKey,

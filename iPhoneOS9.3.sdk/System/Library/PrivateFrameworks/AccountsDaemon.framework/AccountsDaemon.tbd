@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/AccountsDaemon.framework/AccountsDaemon
 current-version:       577.4.14
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _ACAccountSyncClientID, _ACAccountSyncDevices, _ACAccountSyncKeychainExtension,
                           _ACAccountSyncQualifiedUsername, _ACDAccountStoreDidChangeNotification, _ACDAccountSyncDevices,
                           _ACDAccountSyncEnabled, _ACDBridgeMOMFilename, _ACDDatabaseFileName, _ACDDatabaseRelativePath,
