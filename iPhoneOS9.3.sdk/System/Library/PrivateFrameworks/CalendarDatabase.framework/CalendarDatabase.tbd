@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CalendarDatabase.framework/CalendarDatabase
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CDBLogInitIfNeeded, _CDBPreferences_Notification_EnableTravelAdvisoriesForAutomaticBehavior,
                           _CalAddCalendarToStore, _CalAlarmAddSnoozedAlarm, _CalAlarmClearExternalProperties,
                           _CalAlarmCopyDefaultAllDayAlarmOffset, _CalAlarmCopyDefaultTimedAlarmOffset, _CalAlarmCopyExternalID,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/system/libcache.dylib
 current-version:       75.3
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __cache_handle_memory_pressure_event, _cache_create, _cache_destroy, _cache_get_and_retain,
                           _cache_get_cost_hint, _cache_get_count_hint, _cache_get_info, _cache_get_info_for_key,
                           _cache_get_info_for_keys, _cache_get_minimum_values_hint, _cache_get_name, _cache_hash_byte_string,

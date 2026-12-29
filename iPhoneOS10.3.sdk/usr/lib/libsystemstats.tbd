@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libsystemstats.dylib
@@ -7,7 +7,7 @@ current-version:       293.50.20
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __systemstats_boot, __systemstats_copy_cookie_path,
                             __systemstats_enumerate_files,
                             __systemstats_get_system_version,

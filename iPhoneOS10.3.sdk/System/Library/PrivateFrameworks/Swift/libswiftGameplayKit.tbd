@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftGameplayKit.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TFE11GameplayKitCSo14GKStateMachine5stateuRxCSo7GKStaterfT8forClassMx_GSqx_,
                             __TFE11GameplayKitCSo17GKPolygonObstacleCfT6pointsGSaV4simd6float2__S0_,
                             __TFE11GameplayKitCSo17GKPolygonObstaclecfT6pointsGSaV4simd6float2__S0_,

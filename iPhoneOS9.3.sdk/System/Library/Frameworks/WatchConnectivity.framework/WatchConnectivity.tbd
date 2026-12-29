@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/WatchConnectivity.framework/WatchConnectivity
 current-version:       79.11
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _LZ4_compress, _LZ4_compressBound, _LZ4_compress_continue, _LZ4_compress_default,
                           _LZ4_compress_destSize, _LZ4_compress_fast, _LZ4_compress_fast_continue, _LZ4_compress_fast_extState,
                           _LZ4_compress_fast_force, _LZ4_compress_forceExtDict, _LZ4_compress_limitedOutput,

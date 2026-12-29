@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CoreBrightness.framework/CoreBrightness
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AABCFactoryFunction, _AggressiveLUT, _AggressiveLUT_x, _AggressiveLUT_y, _AlphaArray, _CCTArray,
                           _CCT_BB_MAX, _CCT_BB_MIN, _CCT_BB_Table, _CCT_Shifted_Table, _CFXAnimateAmbientAdaptationModes,
                           _CFXChromaticity2CCT, _CFXChromaticity2Tristimulus, _CFXChromaticity2uv, _CFXClearReport, _CFXCreate,

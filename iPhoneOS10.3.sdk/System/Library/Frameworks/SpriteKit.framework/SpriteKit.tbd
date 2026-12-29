@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/Frameworks/SpriteKit.framework/SpriteKit
@@ -7,7 +7,7 @@ current-version:       2
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _Color_fsh, _Color_vsh, _DiscardRect_fsh, _Discard_fsh,
                             _Discard_vsh, _FastSingleRect_fsh, _FastSingleRect_vsh,
                             _FastSingleWithVertexTransform_vsh, _FastSingle_fsh,

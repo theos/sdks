@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/MusicStoreUI.framework/MusicStoreUI
 current-version:       1187.21
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _MSGetTrackListBorderColor, _MSGetTrackListEvenRowColor, _MSGetTrackListOddRowColor,
                           _MusicStoreUIVersionNumber, _MusicStoreUIVersionString ]
     objc-classes:       [ _MSAudioProgressView, _MSPieImageView, _MSPurchaseBatch, _MSPurchasesViewController,

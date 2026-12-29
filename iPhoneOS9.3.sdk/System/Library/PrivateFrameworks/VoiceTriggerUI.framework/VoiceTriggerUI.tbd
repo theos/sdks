@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/VoiceTriggerUI.framework/VoiceTriggerUI
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _VTUI_AVAudioSessionPortBorealisInput, _VoiceTriggerUIVersionNumber, _VoiceTriggerUIVersionString,
                           _kVTUIAspectRatioDeviceDoneN61Cable, _kVTUIAspectRatioDeviceDoneN61NoCable,
                           _kVTUIAspectRatioDeviceIntroN61, _kVTUIFontSize_Button, _kVTUIFontSize_ButtonSmall,

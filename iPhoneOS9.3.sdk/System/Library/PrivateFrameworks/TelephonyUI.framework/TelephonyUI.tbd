@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/TelephonyUI.framework/TelephonyUI
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _TPAirplaneViewCreate, _TPDialerSoundControllerDidEndSoundsNotification,
                           _TPDialerSoundControllerWillBeginSoundsNotification, _TPIsN9xScreen, _TPIsUnknown, _TPMainScreenScale,
                           _TPPixelCGCeiling, _TPPixelCGFloor, _TPRectIntegral, _TPShouldHideVoicemailUI,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libAWDSupportFramework.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AWDAddressBookSyncFullSyncEventReadFrom, _AWDAirPlayAudioSessionEndedOnClientReadFrom,
                           _AWDAirPlayAudioSessionEndedOnServerReadFrom, _AWDAirPlayAudioSessionStartedOnClientReadFrom,
                           _AWDAirPlayAudioSessionStartedOnServerReadFrom, _AWDAirPlayPhotoSessionEndedOnClientReadFrom,

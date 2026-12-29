@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/CoreBrightness.framework/CoreBrightness
@@ -7,7 +7,7 @@ current-version:       1
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _AABCFactoryFunction, _AggressiveLUT, _AggressiveLUT_x,
                             _AggressiveLUT_y, _AlphaArray,
                             _CBU_IsNightShiftSupported, _CCTArray, _CCT_BB_MAX,

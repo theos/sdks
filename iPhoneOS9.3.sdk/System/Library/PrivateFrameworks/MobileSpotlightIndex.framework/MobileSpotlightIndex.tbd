@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/MobileSpotlightIndex.framework/MobileSpotlightIndex
 current-version:       964
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _MDPlistArrayGetCount, _MDPlistArrayGetPlistObjectAtIndex, _MDPlistArrayIterate,
                           _MDPlistBooleanGetValue, _MDPlistBytesAddBoolean, _MDPlistBytesAddCString, _MDPlistBytesAddData,
                           _MDPlistBytesAddDate, _MDPlistBytesAddInteger, _MDPlistBytesAddInternedCString, _MDPlistBytesAddNull,

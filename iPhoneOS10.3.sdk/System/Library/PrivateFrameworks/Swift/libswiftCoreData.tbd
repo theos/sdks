@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftCoreData.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TFE8CoreDataCSo22NSManagedObjectContext5countuRxSo20NSFetchRequestResultrfzT3forGCSo14NSFetchRequestx__Si,
                             __TFE8CoreDataCSo22NSManagedObjectContext5fetchuRxSo20NSFetchRequestResultrfzGCSo14NSFetchRequestx_GSax_,
                             __TFE8CoreDataV10Foundation10CocoaErrorg13validationKeyGSqSS_,

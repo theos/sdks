@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libform.5.4.dylib
 current-version:       5.4
 compatibility-version: 5.4
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _TYPE_ALNUM, _TYPE_ALPHA, _TYPE_ENUM, _TYPE_INTEGER, _TYPE_IPV4, _TYPE_NUMERIC, _TYPE_REGEXP,
                           ___form_5_4VersionNumber, ___form_5_4VersionString, __nc_Copy_Argument, __nc_Copy_Type,
                           __nc_Default_Field, __nc_Default_FieldType, __nc_Default_Form, __nc_First_Active_Field,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/AnnotationKit.framework/AnnotationKit
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AKAdornmentZPositionOffset, _AKAlignmentGuideLayerLineWidth, _AKBoxLayerBorderWidth,
                           _AKControllerWillTeardownNotification, _AKCopyPasteItemUTI, _AKDetectorMode,
                           _AKEllipseLayerBorderWidth, _AKFormFeatureFlags, _AKLog, _AKLoupeAnnotationRendererFastPathImage,

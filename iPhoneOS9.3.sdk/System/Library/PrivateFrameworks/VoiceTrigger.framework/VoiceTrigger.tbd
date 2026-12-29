@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/VoiceTrigger.framework/VoiceTrigger
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _NDBlobBuildBlob, _NDBlobGetBlobSize, _VSAssetTypeVoiceTriggerModel,
                           _VTAssetManager_DownloadedAssetKey, _VTAssetManager_NewAssetDownloadedNotificationKey,
                           _VTAssetManager_NewMetadataAvailableNotificationKey, _VTBuildVersion,

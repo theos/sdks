@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/GameKitServices.framework/Frameworks/ViceroyTrace.framework/ViceroyTrace
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AWDFacetimeSubmitMetric, _AWDGCKSubmitLinkStatusMetric, _GKSSubmitAWDMetricsFromGameD,
                           _OpenGKSPerformanceHandle, _VCMarcoAction, _VCMarcoAddCallMetric_Double, _VCMarcoAddCallMetric_Int,
                           _VCMarcoAddLogFile, _VCMarcoBegin, _VCMarcoEnd, _VCMarcoLog, _VCMarcoNoteCheckpoint,

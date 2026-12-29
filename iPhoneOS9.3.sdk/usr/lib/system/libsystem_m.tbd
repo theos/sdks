@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/system/libsystem_m.dylib
 current-version:       3105
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __FE_DFL_ENV, ___Libm_version, ___cos_d2, ___cos_f4, ___cospi, ___cospif, ___exp10, ___exp10f,
                           ___fegetfltrounds, ___fpclassify, ___fpclassifyd, ___fpclassifyf, ___fpclassifyl, ___inline_isfinited,
                           ___inline_isfinitef, ___inline_isfinitel, ___inline_isinfd, ___inline_isinff, ___inline_isinfl,

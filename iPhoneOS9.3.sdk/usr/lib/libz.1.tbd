@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libz.1.dylib
 current-version:       1.2.5
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _adler32, _adler32_combine, _compress, _compress2, _compressBound, _crc32, _crc32_combine, _deflate,
                           _deflateBound, _deflateCopy, _deflateEnd, _deflateInit2_, _deflateInit_, _deflateParams, _deflatePrime,
                           _deflateReset, _deflateSetDictionary, _deflateSetHeader, _deflateTune, _get_crc_table, _gzbuffer,

@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftAVFoundation.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TFE12AVFoundationVSC11CMTimeRange19_bridgeToObjectiveCfT_CSo7NSValue,
                             __TFE12AVFoundationVSC13CMTimeMapping19_bridgeToObjectiveCfT_CSo7NSValue,
                             __TFE12AVFoundationVSC6CMTime19_bridgeToObjectiveCfT_CSo7NSValue,

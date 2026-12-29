@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libBasebandUSB.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __ZN3usb3log4file6stream11logMessagesENSt3__110shared_ptrIN3ctu10LogMessageEEE,
                             __ZN3usb3log4file6stream13configureSizeENS2_7logSizeE,
                             __ZN3usb3log4file6stream16stopLogging_syncEv,

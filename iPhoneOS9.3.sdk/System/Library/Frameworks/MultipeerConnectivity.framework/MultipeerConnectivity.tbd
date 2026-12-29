@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/MultipeerConnectivity.framework/MultipeerConnectivity
 current-version:       87.1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AFRCGetLFInfo, _AGPSessionBroadcast, _AGPSessionCreate, _AGPSessionEvent,
                           _AGPSessionMaximumSegmentSize, _AGPSessionRelease, _AGPSessionSendAudioTo, _AGPSessionSendTo,
                           _AGPSessionStatistics, _BWEUpdateFilterType, _BWE_CalcRxEstimate_New, _BWE_SetBWEstMode,

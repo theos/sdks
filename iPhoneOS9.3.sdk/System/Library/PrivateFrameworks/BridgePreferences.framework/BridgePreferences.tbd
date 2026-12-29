@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/BridgePreferences.framework/BridgePreferences
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _BPSAccessoryColor, _BPSAccessoryHighlightColor, _BPSActivationLockCapabilityKey, _BPSAlertGroupID,
                           _BPSApplyStyleToNavBar, _BPSBackgroundColor, _BPSBackgroundColorWhiteLevel,
                           _BPSBacklightAwakeExtendKey, _BPSBoldFontWithSize, _BPSBridgePreferencesVersionNumber,

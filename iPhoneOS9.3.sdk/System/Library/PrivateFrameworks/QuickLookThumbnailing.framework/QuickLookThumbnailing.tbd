@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/QuickLookThumbnailing.framework/QuickLookThumbnailing
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _GSDocumentThumbnailsNameSpace, _QLCompareVersion, _QLThumbnailAdditionBaseImageName,
                           _QLThumbnailAdditionMetadataKey, _QLThumbnailAdditionName, _QLThumbnailAdditionPackageName,
                           _QLThumbnailDictionaryXattrName, _QLThumbnailError, _QLThumbnailErrorDomain,

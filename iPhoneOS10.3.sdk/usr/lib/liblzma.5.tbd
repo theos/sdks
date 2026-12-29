@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/liblzma.5.dylib
 current-version:       6.3
 compatibility-version: 6
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _lzma_5VersionNumber, _lzma_5VersionString,
                             _lzma_alloc, _lzma_alone_decoder,
                             _lzma_alone_decoder_init, _lzma_alone_encoder,

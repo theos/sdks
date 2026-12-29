@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/Parsec.framework/Parsec
 current-version:       960
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _PRSFairPlayErrorDomain, _PRSLog, _PRSParsecVersionNumber, _PRSParsecVersionString,
                           _PRSSetLoggingBlock, _gConnectionChangedBlocks, _gExtraParam, _gPRSLogLevel,
                           _kHTTPHeaderXAppleActionSignature, _locationLock, _main, _printByteArrayAsInt, _prs_compress,

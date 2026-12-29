@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CalendarUIKit.framework/CalendarUIKit
 current-version:       120.2
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CUIKBundle, _CUIKEventDescriptionWasInvalidatedNotification, _CUIKEventTimeDetectorResultAllDayKey,
                           _CUIKEventTimeDetectorResultEndDateKey, _CUIKEventTimeDetectorResultStartDateKey,
                           _CUIKEventTimeDetectorResultTimeZoneKey, _CUIKEventTimeDetectorResultTitleKey, _CUIKLogInitIfNeeded,

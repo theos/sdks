@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/CoreEmoji.framework/CoreEmoji
 current-version:       40.3.3
 compatibility-version: 1
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _CEMCopyEmojiTokens, _CEMCreateEmojiCharacterSet,
                             _CEMCreateEmojiLocaleData,
                             _CEMEmojiLocaleDataCopyCommonEmojiTokens,

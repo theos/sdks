@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/ChunkingLibrary.framework/ChunkingLibrary
 current-version:       167
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CKBeginImport, _CKCalculateFileSignature, _CKCalculateFileSignatureWithFlags,
                           _CKCalculateItemSignature, _CKCheckChunkStoreDB, _CKChunkCoderCreate, _CKChunkCoderFinish,
                           _CKChunkCoderRelease, _CKChunkCoderUpdate, _CKChunkCryptorCreate, _CKChunkCryptorRelease,

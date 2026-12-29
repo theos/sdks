@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libstdc++.6.dylib
 current-version:       104.2
 compatibility-version: 7
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __ZN10__gnu_norm15_List_node_base4hookEPS0_,
                             __ZN10__gnu_norm15_List_node_base4swapERS0_S1_,
                             __ZN10__gnu_norm15_List_node_base6unhookEv,

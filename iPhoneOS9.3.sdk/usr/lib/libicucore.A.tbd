@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libicucore.A.dylib
 current-version:       55.1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _T_CString_int64ToString, _T_CString_integerToString, _T_CString_stringToInteger,
                           _T_CString_toLowerCase, _T_CString_toUpperCase, _UCNV_FROM_U_CALLBACK_ESCAPE,
                           _UCNV_FROM_U_CALLBACK_SKIP, _UCNV_FROM_U_CALLBACK_STOP, _UCNV_FROM_U_CALLBACK_SUBSTITUTE,

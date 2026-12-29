@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/PhotosPlayer.framework/PhotosPlayer
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CMTimeMod, _ISBlurFilterName, _ISBlurKeyPath, _ISCircularEaseOut, _ISCubicEaseOut,
                           _ISDefaultLiveSwipeDuration, _ISExifOrientationFromImageOrientation, _ISInvalidTransitionRequestID,
                           _ISKDebugIsEnabled, _ISKDebugTrace, _ISPlayerDebugInfoDidChangeNotification,

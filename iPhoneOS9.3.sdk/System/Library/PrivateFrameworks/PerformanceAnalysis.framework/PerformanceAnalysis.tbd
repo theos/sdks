@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/PerformanceAnalysis.framework/PerformanceAnalysis
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CSSymbolOwnerGetRangeOfText_SP, _CopyMountStatusData, _CountedStateForSampleThread,
                           _CreateDsymSymbolOwnerForUUID, _CreateSymbolOwnerForUUIDAtPath, _CreateSymbolicatorForLiveProcess,
                           _FreeMountStatusData, _MachToNano, '_OBJC_EHTYPE_$_PAException', _PACFBundleCopyStringForKey,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libcompression.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _compression_decode_buffer, _compression_decode_scratch_buffer_size, _compression_encode_buffer,
                           _compression_encode_scratch_buffer_size, _compression_stream_build_shared_dict,
                           _compression_stream_destroy, _compression_stream_get_state_size,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/AppleSauce.framework/AppleSauce
 current-version:       0
 compatibility-version: 0
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZN10applesauce11this_thread2v18get_nameEv,
                           __ZN10applesauce11this_thread2v18set_nameERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE,
                           __ZN10applesauce2v114temporary_path5resetEv,

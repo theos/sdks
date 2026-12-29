@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libprotobuf.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZN6google8protobuf10ReflectionD0Ev, __ZN6google8protobuf10ReflectionD1Ev,
                           __ZN6google8protobuf10ReflectionD2Ev, __ZN6google8protobuf10SimpleDtoaEd,
                           __ZN6google8protobuf10SimpleFtoaEf, __ZN6google8protobuf10SimpleItoaEi,

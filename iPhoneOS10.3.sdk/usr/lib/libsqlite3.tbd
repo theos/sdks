@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libsqlite3.dylib
 current-version:       254.6
 compatibility-version: 9
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __sqlite3_lockstate,
                             __sqlite3_purgeEligiblePagerCacheMemory,
                             __sqlite3_system_busy_handler, __sqlite_auto_profile,

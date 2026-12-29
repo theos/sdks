@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CoreTime.framework/CoreTime
 current-version:       163
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CORETIME_DATA_FACILITY, _CORETIME_LOG_FACILITY, _CoreTimeVersionNumber, _CoreTimeVersionString,
                           _TMAirplaneModeChanged, _TMBBTimeActiveNotification, _TMCFNotificationCenterAddObserver,
                           _TMCmdFromName, _TMCommandNameFromCmd, _TMCommonCFAbsoluteTimeToTimeval,

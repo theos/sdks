@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/ScreenReaderCore.framework/ScreenReaderCore
 current-version:       390
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _SCRCArgumentParserRunWithClassName, _SCRCEnableProcessKeepAlive, _SCRCFormatFloat,
                           _SCRCFormatFloatWithPercentage, _SCRCFormatInteger, _SCRCFormatNumber, _SCRCFormatUnsignedInteger,
                           _SCRCGestureStateToString, _SCRCLogInitializeWithKeys, _SCRCLogMaskThread, _SCRCLogMaskUIElement,

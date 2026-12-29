@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/ParsecSubscriptionServiceSupport.framework/ParsecSubscriptionServiceSupport
 current-version:       960
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _ParsecSubscriptionServiceSupportVersionNumber, _ParsecSubscriptionServiceSupportVersionString,
                           _kPPSSSSubscriptionInfo, _kPSSSDateCreated, _kPSSSDateModified, _kPSSSExpirationDate, _kPSSSIdentifier,
                           _kPSSSIdentifierType, _kPSSSIdentifierTypeBundle, _kPSSSIdentifierTypeURL, _kPSSSMachServiceName,

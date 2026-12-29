@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libBBUpdaterDynamic.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AMFDRAppendPermissionsString, _AMFDRCopyClientId, _AMFDRCopyDeviceKeys, _AMFDRCopyDisposableKeys,
                           _AMFDRCopyUnderlyingDictionary, _AMFDRCreateInstanceString, _AMFDRCreateLocalPending,
                           _AMFDRCreatePermissionsString, _AMFDRCreateWithOptions, _AMFDRDataCopy, _AMFDRDataCopyDigest,

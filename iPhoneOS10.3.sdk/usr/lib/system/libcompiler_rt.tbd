@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/system/libcompiler_rt.dylib
@@ -7,7 +7,7 @@ current-version:       62.1
 compatibility-version: 1
 parent-umbrella:       System
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ ___atomic_compare_exchange,
                             ___atomic_compare_exchange_1,
                             ___atomic_compare_exchange_2,

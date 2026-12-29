@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /usr/lib/libdscsym.dylib
@@ -7,7 +7,7 @@ current-version:       148.3
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _dscsymVersionNumber, _dscsymVersionString,
                             _dscsym_buffer_iterate_binaries,
                             _dscsym_copy_dscsym_files, _dscsym_iterate_binaries,

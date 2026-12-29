@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/CloudKit.framework/CloudKit
 current-version:       482.30
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CKAcceptablePredicateValueClasses, _CKAcceptableValueClasses, _CKAccountChangedNotification,
                           _CKAllTokensKey, _CKAppIdentifierFromTeamAppTuple, _CKBoolFromCKTernary, _CKBuildVersion,
                           _CKCFDictionaryForEach, _CKCNContactEmailAddressesKey, _CKCanRetryForError,

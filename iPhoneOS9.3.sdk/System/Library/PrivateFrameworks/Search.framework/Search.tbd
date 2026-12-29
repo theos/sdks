@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/Search.framework/Search
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _SPAllDomainKeys, _SPAllDomainsVector, _SPCanEnableInternetDomains, _SPCategoryForDomain,
                           _SPDayAndTimeStringForDate, _SPDayStringForDate, _SPDisplayIdentifierForDomain,
                           _SPDisplayNameForDomain, _SPDisplayNameForExtendedDomain, _SPDomainOrderingIsTransient,

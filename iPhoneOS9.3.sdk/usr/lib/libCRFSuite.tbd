@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libCRFSuite.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _crf_content_set, _crf_create_instance, _crf_data_append, _crf_data_finish, _crf_data_init,
                           _crf_item_append_content, _crf_item_finish, _crf_item_init, _crf_output_finish, _crf_output_init,
                           _crf_paragraph_finish, _crf_paragraph_init_with_attrs, _crf_paragraph_set_id, _crf_sequence_append,

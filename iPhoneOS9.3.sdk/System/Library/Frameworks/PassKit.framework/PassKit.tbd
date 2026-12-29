@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/PassKit.framework/PassKit
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     re-exports:         [ /System/Library/PrivateFrameworks/PassKitCore.framework/PassKitCore ]
     symbols:            [ _PKAddPaymentPassEntitlement, _PKAlertForDisplayableError, _PKAppearanceApplyToContainer,
                           _PKAppearanceApplyToContainerSkippingChildren, _PKAppearanceApplyToRemoteUIObjectModel,

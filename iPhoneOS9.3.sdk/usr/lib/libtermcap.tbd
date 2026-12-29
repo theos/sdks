@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libncurses.5.4.dylib
 current-version:       5.4
 compatibility-version: 5.4
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _BC, _COLORS, _COLOR_PAIR, _COLOR_PAIRS, _COLS, _ESCDELAY, _LINES, _PAIR_NUMBER, _PC, _SP, _TABSIZE,
                           _UP, ___ncurses_5_4VersionNumber, ___ncurses_5_4VersionString, __nc_access, __nc_add_to_try,
                           __nc_align_termtype, __nc_basename, __nc_baudrate, __nc_build_wch, __nc_capcmp, __nc_captoinfo,

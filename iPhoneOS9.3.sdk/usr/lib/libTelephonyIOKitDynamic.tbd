@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libTelephonyIOKitDynamic.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZGVN3ctu9SingletonINS_5power9assertionES2_NS_23PthreadMutexGuardPolicyIS2_EEE9sInstanceE,
                           __ZN3ctu5iokit10controller12release_syncEv,
                           __ZN3ctu5iokit10controller14setMesaQualityENS0_31TelephonyIOKitMesaSignalQualityE,

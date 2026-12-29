@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libnetwork.dylib
 current-version:       583.50.1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ ___networkVersionNumber, ___networkVersionString, _nw_udp_listener_cancel, _nw_udp_listener_create,
                           _nw_udp_listener_dispose, _nw_udp_listener_get_port, _nw_udp_listener_obj_alloc,
                           _nw_udp_listener_start, _nw_udp_session_cancel, _nw_udp_session_copy_current_path,

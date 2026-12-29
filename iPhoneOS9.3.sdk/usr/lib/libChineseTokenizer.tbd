@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libChineseTokenizer.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _ChineseTokenizerAdvanceToNextToken, _ChineseTokenizerCreate, _ChineseTokenizerGetCurrentTokenRange,
                           _ChineseTokenizerGoToTokenAtIndex, _ChineseTokenizerRelease, _ChineseTokenizerSetDynamicLexicon,
                           _ChineseTokenizerSetString, __ZTINSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE,

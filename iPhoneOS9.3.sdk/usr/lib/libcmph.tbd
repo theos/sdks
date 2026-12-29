@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libcmph.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ ___cmph_dump, ___cmph_load, ___config_destroy, ___config_new, _bdz_config_destroy, _bdz_config_new,
                           _bdz_config_set_b, _bdz_config_set_hashfuncs, _bdz_destroy, _bdz_dump, _bdz_load, _bdz_lookup_table,
                           _bdz_new, _bdz_pack, _bdz_packed_size, _bdz_ph_config_destroy, _bdz_ph_config_new,

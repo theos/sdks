@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/CoreData.framework/CoreData
 current-version:       641.6
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _NSAddedPersistentStoresKey, _NSAffectedObjectsErrorKey, _NSAffectedStoresErrorKey,
                           _NSAutomaticMigrationUseDocumentDestinationOption, _NSBinaryStoreType, _NSCoreDataVersionNumber,
                           _NSDeletedObjectsKey, _NSDetailedErrorsKey, _NSErrorMergePolicy,

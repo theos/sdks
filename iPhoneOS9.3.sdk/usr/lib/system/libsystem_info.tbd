@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/system/libsystem_info.dylib
 current-version:       477.50.4
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _LI_get_thread_item, _LI_get_thread_list, _LI_ils_create, _LI_set_thread_item, _LI_set_thread_list,
                           _NETGROUP, ___check_rhosts_file, ___dn_skipname, ___ivaliduser, ___ivaliduser_af, ___ivaliduser_sa,
                           ___rcmd_errstr, ___xdrrec_getrec, ___xdrrec_setnonblock, __authenticate, __fsi_free_file_netgroup,

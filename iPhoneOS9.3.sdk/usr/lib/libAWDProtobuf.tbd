@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libAWDProtobuf.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZN3awd7metrics10MetricFile10SharedCtorEv, __ZN3awd7metrics10MetricFile10SharedDtorEv,
                           __ZN3awd7metrics10MetricFile16default_instanceEv, __ZN3awd7metrics10MetricFile17default_instance_E,
                           __ZN3awd7metrics10MetricFile17kModelFieldNumberE, __ZN3awd7metrics10MetricFile20kTzOffsetFieldNumberE,

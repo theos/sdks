@@ -1,12 +1,12 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Bom.framework/Bom
 current-version:       193
 compatibility-version: 2
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ _BOMAppleDoubleADPathToPath,
                             _BOMAppleDoubleCopyHeader, _BOMAppleDoubleIsADFile,
                             _BOMAppleDoublePathToADPath,

@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libSystem.B.dylib
 current-version:       1226.10.1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     re-exports:         [ /usr/lib/system/libcache.dylib, /usr/lib/system/libcommonCrypto.dylib,
                           /usr/lib/system/libcompiler_rt.dylib, /usr/lib/system/libcopyfile.dylib,
                           /usr/lib/system/libcorecrypto.dylib, /usr/lib/system/libdispatch.dylib, /usr/lib/system/libdyld.dylib,

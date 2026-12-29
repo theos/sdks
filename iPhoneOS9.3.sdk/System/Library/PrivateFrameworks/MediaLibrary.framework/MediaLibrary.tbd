@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/MediaLibrary.framework/MediaLibrary
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _MLErrorDomain, _MLLibraryDeviceLibraryIdentifier, _MediaLibraryVersionNumber,
                           _MediaLibraryVersionString,
                           __Z17_valueFromNSValueINSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEET_P11objc_object,

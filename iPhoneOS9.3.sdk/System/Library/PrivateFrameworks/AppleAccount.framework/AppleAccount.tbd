@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/AppleAccount.framework/AppleAccount
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AAAccountConfigChangedNotification, _AAAccountMigratedNotification, _AACloudKitMigrationStateDone,
                           _AACloudKitMigrationStateFailed, _AACloudKitMigrationStateMigrating, _AACloudKitMigrationStateNone,
                           _AACloudKitMigrationStateNotNeeded, _AACloudKitMigrationStateStart, _AACopyURLEncodedString,

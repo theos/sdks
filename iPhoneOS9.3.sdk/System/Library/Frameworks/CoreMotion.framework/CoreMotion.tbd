@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/CoreMotion.framework/CoreMotion
 current-version:       1861.3.25
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AKSC_Decomp8975, _AKSC_InitDecomp8975, _AKSC_SetHDOELevel, _AKSC_abs16, _AKSC_angRng, _AKSC_atan2,
                           _AKSC_buffer, _AKSC_cholDc, _AKSC_cholSl, _AKSC_cos, _AKSC_div16, _AKSC_div16f, _AKSC_div32,
                           _AKSC_fitOnPlane, _AKSC_getCoeff, _AKSC_invSqrt, _AKSC_norm16, _AKSC_norm32, _AKSC_sin, _AKSC_sqrt16,

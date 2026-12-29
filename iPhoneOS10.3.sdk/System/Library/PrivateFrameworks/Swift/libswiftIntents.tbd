@@ -1,5 +1,5 @@
 --- !tapi-tbd-v2
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 flags:                 [ flat_namespace ]
 install-name:          /System/Library/PrivateFrameworks/Swift/libswiftIntents.dylib
@@ -7,7 +7,7 @@ current-version:       802.2.25
 compatibility-version: 1
 objc-constraint:       retain_release
 exports:
-  - archs:                [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:                [ armv7, armv7s, arm64 ]
     symbols:              [ __TFE7IntentsCSo19INRequestRideIntentCfT14pickupLocationGSqCSo11CLPlacemark_15dropOffLocationGSqS1__14rideOptionNameGSqCSo17INSpeakableString_9partySizeGSqSi_13paymentMethodGSqCSo15INPaymentMethod_19scheduledPickupTimeGSqCSo21INDateComponentsRange__S0_,
                             __TFE7IntentsCSo19INRequestRideIntentcfT14pickupLocationGSqCSo11CLPlacemark_15dropOffLocationGSqS1__14rideOptionNameGSqCSo17INSpeakableString_9partySizeGSqSi_13paymentMethodGSqCSo15INPaymentMethod_19scheduledPickupTimeGSqCSo21INDateComponentsRange__S0_,
                             __TFE7IntentsCSo19INRequestRideIntentg9partySizeGSqSi_,

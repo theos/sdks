@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/CoreMIDI.framework/CoreMIDI
 current-version:       69
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _MIDIClientCreate, _MIDIClientCreateWithBlock, _MIDIClientDispose, _MIDIConfigCheckVirginState,
                           _MIDIConfigDelete, _MIDIConfigDuplicate, _MIDIConfigExists, _MIDIConfigGetCurrent, _MIDIConfigGetList,
                           _MIDIConfigInstall, _MIDIConfigNew, _MIDIConfigRename, _MIDIDestinationCreate,

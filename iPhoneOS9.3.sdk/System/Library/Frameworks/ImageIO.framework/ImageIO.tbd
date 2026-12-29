@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/ImageIO.framework/ImageIO
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CGCopyBasicPropertiesOfImageAtPath, _CGImageCopyFileWithGPSInformation,
                           _CGImageCopyFileWithParameters, _CGImageCopyJPEGData, _CGImageCopyJPEGDataAndColorSpace,
                           _CGImageCopySourceData, _CGImageCreateByMatchingToColorSpace, _CGImageCreateByScaling,

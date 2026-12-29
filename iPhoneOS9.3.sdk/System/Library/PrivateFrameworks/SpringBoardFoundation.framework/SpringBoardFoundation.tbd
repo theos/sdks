@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/SpringBoardFoundation.framework/SpringBoardFoundation
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AKUnregisterAllAppleIDs, _CropRectForDevice, _IDSHardDeregister, _NameForDevice, _ParallaxForDevice,
                           _SBDefaultKeyBlockedForPasscode, _SBDefaultKeyDeviceLockBlockStateGeneration,
                           _SBDefaultKeyDeviceLockPendingWipe, _SBDefaultKeyNumberOfFailedPasscodeAttempts,

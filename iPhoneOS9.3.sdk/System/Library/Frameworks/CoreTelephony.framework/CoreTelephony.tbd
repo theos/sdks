@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/CoreTelephony.framework/CoreTelephony
 current-version:       0
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CTCallAddressBlocked, _CTCallAnswer, _CTCallAnswerEndingActive,
                           _CTCallAnswerEndingActiveWithSourceIdentifier, _CTCallAnswerEndingHeld, _CTCallAnswerWithOptions,
                           _CTCallAnswerWithSourceIdentifier, _CTCallCopyAddress, _CTCallCopyCountryCode,

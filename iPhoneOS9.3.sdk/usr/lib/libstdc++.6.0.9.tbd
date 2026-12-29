@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libstdc++.6.dylib
 current-version:       104.2
 compatibility-version: 7
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZGVNSt10moneypunctIcLb0EE2idE, __ZGVNSt10moneypunctIcLb1EE2idE, __ZGVNSt10moneypunctIwLb0EE2idE,
                           __ZGVNSt10moneypunctIwLb1EE2idE, __ZGVNSt11__timepunctIcE2idE, __ZGVNSt11__timepunctIwE2idE,
                           __ZGVNSt7collateIcE2idE, __ZGVNSt7collateIwE2idE,

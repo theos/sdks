@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/FlightUtilities.framework/FlightUtilities
 current-version:       74
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _FUFactoryProvider_Default, _FUFactoryProvider_FlightStats, _FUFactoryProvider_FlyteComm ]
     objc-classes:       [ _FUAirline, _FUAirport, _FUErrorView, _FUFLightTrack, _FUFlight, _FUFlightCodeShare, _FUFlightFactory,
                           _FUFlightFactory_FlightStats, _FUFlightFactory_FlyteComm, _FUFlightInfoView,

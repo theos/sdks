@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/PrivateFrameworks/CalendarDaemon.framework/CalendarDaemon
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _CADCopyEntity, _CADDeleteEntity, _CADEKPersistentEventDefaultPropertiesToLoad, _CADEntityGetObjectID,
                           _CADEntityIsInRestrictedStore, _CADExitStatusCode_Normal,
                           _CADExitStatusCode_UnexpectedCompletionOfMainFunction, _CADLogFlush, _CADLogInitIfNeeded,

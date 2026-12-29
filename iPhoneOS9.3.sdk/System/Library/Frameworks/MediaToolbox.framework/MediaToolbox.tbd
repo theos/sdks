@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /System/Library/Frameworks/MediaToolbox.framework/MediaToolbox
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _AVIFormatReaderCreateFromStream, _AudioMentorDispose, _AudioMentorInvalidate, _AudioMentorNew,
                           _AudioMentorSetClientPID, _AudioMentorSetModeToDoNothing, _AudioMentorSetModeToEmptyEdit,
                           _AudioMentorSetModeToForwardPlayback, _AudioMentorSetModeToReversePlayback,

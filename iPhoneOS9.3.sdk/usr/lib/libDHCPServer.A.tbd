@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libDHCPServer.A.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ _DHCPSCopyDisabledInterfaces, _DHCPSDHCPLeaseListCreate, _DHCPSDHCPLeaseListNotificationKey,
                           _DHCPSDisabledInterfacesNotificationKey, _DHCPServer_AVersionNumber, _DHCPServer_AVersionString,
                           _PLCacheEntry_create, _PLCacheEntry_free, _PLCache_add, _PLCache_append, _PLCache_count, _PLCache_free,

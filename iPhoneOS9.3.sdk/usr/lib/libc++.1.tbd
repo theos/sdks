@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libc++.1.dylib
 current-version:       237.2
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZNKSt16nested_exception14rethrow_nestedEv, __ZNKSt3__110__time_put8__do_putEPcRS1_PK2tmcc,
                           __ZNKSt3__110__time_put8__do_putEPwRS1_PK2tmcc, __ZNKSt3__110error_code7messageEv,
                           __ZNKSt3__110moneypunctIcLb0EE11do_groupingEv, __ZNKSt3__110moneypunctIcLb0EE13do_neg_formatEv,

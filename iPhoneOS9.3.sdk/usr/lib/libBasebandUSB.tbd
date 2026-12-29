@@ -1,11 +1,11 @@
 ---
-archs:                 [ armv7, armv7s, arm64, i386, x86_64 ]
+archs:                 [ armv7, armv7s, arm64 ]
 platform:              ios
 install-name:          /usr/lib/libBasebandUSB.dylib
 current-version:       1
 compatibility-version: 1
 exports:
-  - archs:              [ armv7, armv7s, arm64, i386, x86_64 ]
+  - archs:              [ armv7, armv7s, arm64 ]
     symbols:            [ __ZGVN3ctu9SingletonIN3usb3log6serverES3_NS_23PthreadMutexGuardPolicyIS3_EEE9sInstanceE,
                           __ZN3ctu9SingletonIN3usb3log6serverES3_NS_23PthreadMutexGuardPolicyIS3_EEE9sInstanceE,
                           __ZN3usb3log4file6stream11logMessagesENSt3__110shared_ptrIN3ctu10LogMessageEEE,
