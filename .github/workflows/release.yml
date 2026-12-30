@@ -2,6 +2,8 @@ name: Release
 
 on:
   push:
+    branches:
+      - master
     paths:
       - '**/*.sdk/**'
   workflow_dispatch:
@@ -26,5 +28,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="${GITHUB_REF##*/}-${GITHUB_SHA:0:7}"
-          gh release create "$TAG" --draft --title "Draft Release"
-          gh release upload "$TAG" ./*.tar.xz
+          gh release create "$TAG" ./*.tar.xz --title "$TAG" --generate-notes
